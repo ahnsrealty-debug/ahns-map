@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <path d="M10 5 H110 V45 H77 V70 H105 L60 119 L15 70 H43 V45 H10 Z" fill="#E60000" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+  <text x="60" y="33" font-family="Arial" font-size="27" font-weight="bold" text-anchor="middle" fill="white">SITE</text>
+</svg>
